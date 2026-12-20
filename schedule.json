@@ -2,15 +2,15 @@
   "council": "Barnsley Council",
   "postcode": "S74 9BG ",
   "putOutBefore": "06:00",
-  "updatedAt": "2026-12-13T04:38:40.535012+00:00",
+  "updatedAt": "2026-12-20T03:28:47.469654+00:00",
   "bins": [
-    {
-      "type": "Brown bin",
-      "collectionDate": "18/12/2026"
-    },
     {
       "type": "Grey bin",
       "collectionDate": "29/12/2026"
+    },
+    {
+      "type": "Brown bin",
+      "collectionDate": "15/01/2027"
     }
   ]
 }
